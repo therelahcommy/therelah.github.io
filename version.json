@@ -1,5 +1,5 @@
 {
-  "latest": "0.2.10",
+  "latest": "0.2.11",
   "released": "2026-12-16",
-  "notes": "Two-step verification with an authenticator app (Settings). Holders: sort by any column, filter by type and nationality, and the top figures follow the filter. Choose Auto, Light or Dark on the sign-in screen."
+  "notes": "Web access is faster over VPN and mobile data: phones now receive compressed data, about 8 times smaller. Also in recent versions: two-step verification (Settings), Holders sorting and filters, and Auto, Light or Dark on the sign-in screen."
 }
